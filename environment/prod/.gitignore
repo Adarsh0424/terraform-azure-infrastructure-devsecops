@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Terraform plan
+*.tfplan
+
+# Sensitive files
+*.tfvars
+.gitleaks.toml
+
+# Reports
+trufflehog-report.json
+tflint-report.txt
+gitleaks-report.json
+infracost-report.json
+report.json
+
+# OS / Editor
+.vscode/
+.DS_Store
+Thumbs.db
